@@ -36,8 +36,6 @@ totalShow : 사용자에게 볼링 최종점수를 보여주기 위한 배열
 
 데이터 예시
 
-  - 3프레임까지 공을 던졌을 때
-
 <img width="708" alt="image" src="https://github.com/Jeong-SoRa/pythonBowling/assets/138327896/24fbdfc3-3645-4444-90d5-10cc2f83e24e">
 
 <img width="713" alt="image" src="https://github.com/Jeong-SoRa/pythonBowling/assets/138327896/5c20519f-dc9b-47ce-a176-461852a2e9e3">
